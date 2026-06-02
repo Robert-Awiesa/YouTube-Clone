@@ -1,0 +1,129 @@
+
+.header{
+    display: flex;
+    margin-bottom: 40px;
+    height: 55px;
+    margin-top: 0;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: white;
+    border-bottom: 1px solid rgb(215, 215, 215);
+    z-index: 100;
+
+}
+.left-section{ 
+    display: flex;
+    align-items: center;
+}
+.middle-section{
+    display: flex;
+    flex: 1;
+    margin-left: 70px;
+    margin-right: 35px;
+    max-width: 500px;
+    align-items: center;
+
+}
+.right-section{
+    width: 180px;
+    margin-right: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+}
+.humburger-menu{
+    height: 24px;
+    margin-left: 24px;
+    margin-right: 24px;
+}
+.youtube-logo{
+    height: 20px;
+}
+.search-button{
+    height: 40px;
+    width: 66px;
+    border: 1px solid rgb(196, 196, 196);
+    background-color: rgb(240, 240, 240);
+    margin-left: -1px;
+    margin-right: 10px;
+    position: relative;
+}
+.search-button .tooltip, .voice-search-button .tooltip, .upload-button .tooltip, .youtube-apps-button .tooltip
+, .notifications-container .tooltip
+{
+    background-color: gray;
+    color: white;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 2px;
+    position: absolute;
+    bottom: -30px;
+    opacity: 0;
+    pointer-events: none;
+}
+.search-button:hover .tooltip, .voice-search-button:hover .tooltip, .upload-button:hover .tooltip,
+.youtube-apps-button:hover .tooltip, .notifications-container:hover .tooltip
+{
+    opacity: 1;
+}
+.search-icon{
+    height: 25px;
+    margin-top: 4px; 
+}
+.voice-search-button{
+    height: 40px;
+    width: 40px;
+    border-radius: 20px; 
+    border: none;
+}
+.voice-search-icon{
+    height: 25px;
+    margin-top: 4px;
+    margin-top: 4px;
+    background-color: rgb(246, 244, 244);
+    
+}
+.search-bar{
+    height: 36px;
+    width: 60px;
+    flex: 1;
+    font-size: 16px;
+    box-shadow: inset 1px 2px 3px rgba(0, 0, 0, 0.05);
+    border: 1px solid rgb(192, 192, 192);
+    border-radius: 2px;
+    width: 0;
+}
+.search-bar::placeholder{
+    font-size: 16px;
+}
+.upload-icon{
+    height: 24px;
+}
+.youtube-apps-icon{
+    height: 24px;
+}
+.notifications-icon{
+    height: 24px;
+}
+.current-user-picture{
+    height: 36px;
+    border-radius: 18px;
+}
+.notifications-container{
+    position: relative;
+}
+.notifications-count{
+    position: absolute;
+    font-family: Roboto, Arial;
+    font-size: 10px;
+    top: -4px;
+    right: -8px;
+    background-color: rgb(219, 3, 3);
+    color: white;
+    padding: 2px 6px;
+    border-radius: 20px;
+}
